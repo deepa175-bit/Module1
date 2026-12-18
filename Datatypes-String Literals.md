@@ -1,4 +1,4 @@
-<img width="347" height="207" alt="502997014-9dbd292a-5736-4618-b270-d9bcaf652fbe" src="https://github.com/user-attachments/assets/e8867863-1e9d-41d7-bc25-0968b791d6ea" /># Datatypes-Read and Print a String in Python
+# Datatypes-Read and Print a String in Python
 
 ## 🎯 Aim
 To write a Python program to read a string from the user and then print it.
